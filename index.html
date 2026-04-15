@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>SheIsMe Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+      div.gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+
+      div.gallery-item {
+        margin: 5px;
+        border: 1px solid #ccc;
+        width: 180px;
+      }
+
+      div.gallery-item:hover {
+        border: 1px solid #777;
+      }
+
+      div.gallery-item img {
+        width: 100%;
+        height: auto;
+      }
+
+      div.gallery-item div.desc {
+        padding: 15px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <ul class="nav">
+      <li><a href="#nolahylton">Nola Hylton</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#more">More</a></li>
+    </ul>
+
+    <h1 id="nolahylton">Nola Hylton</h1>
+
+    <img
+      class="imgnola"
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlwr5vuOCRY6pzG7O4awaey4hb4hVnwWXiQ&s"
+    />
+    <section>
+      <h2>Who is Nola Hylton?</h2>
+      <article>
+        <p>
+          Nola Hylton is an oncologist who pioneered magnetic resonance imaging
+          in MRI scans for the detection, diagnosis, and staging of breast
+          cancer.
+        </p>
+      </article>
+    </section>
+
+    <section>
+      <h2 id="about">About</h2>
+      <article>
+        <ul>
+          <li>Born in Mount Vernon, New York in 1957</li>
+          <li>
+            Professor in Residence in the Department of Radiology and Biomedical
+            Imaging
+          </li>
+          <li>
+            Director of the Breast Imaging Research Group at the University of
+            California, San Francisco.
+          </li>
+          <li>
+            Works to optimize MRI techniques for assessing and managing breast
+            cancer
+          </li>
+          <li>
+            Was one of the few Black women with a doctorate degree during the
+            1980s
+          </li>
+        </ul>
+      </article>
+
+      <div class="scroll-container">
+        <img
+          src="https://static01.nyt.com/images/2012/04/21/nyregion/MOUNTVERNON1/MOUNTVERNON1-articleLarge-v2.jpg?quality=75&auto=webp&disable=upscale"
+          alt="Cinque Terre"
+        />
+        <img
+          src="https://i.ytimg.com/vi/TqH5y2E7oOk/maxresdefault.jpg"
+          alt="Forest"
+        />
+        <img
+          src="https://radiology.ucsf.edu/sites/default/files/wysiwyg/research/breast-imaging/2015_Breast_Research_web2.jpg"
+          alt="Northern Lights"
+        />
+      </div>
+    </section>
+
+    <section>
+      <h2 id="achievements">Inspiring Achievements</h2>
+      <article>
+        <table>
+          <tr>
+            <th>Table header</th>
+            <th>Table header</th>
+          </tr>
+          <tr>
+            <td>Education</td>
+            <td>
+              Received her B.S. in Chemical Engineering and her PhD in Applied
+              Physics
+            </td>
+          </tr>
+          <tr>
+            <td>Leadership</td>
+            <td>Has been a leader in the field of MRI for over 20 years</td>
+          </tr>
+          <tr>
+            <td>Awards</td>
+            <td>
+              Received the ISMRM Gold Medal award for impactful research
+              contributions<br />Outstanding Contribution Award<br />Research
+              Scholar
+            </td>
+          </tr>
+          <tr>
+            <td>Publishing</td>
+            <td>Table data</td>
+          </tr>
+        </table>
+      </article>
+    </section>
+
+    <section>
+      <h2 id="more">Want to learn more?</h2>
+      <button>Click here!</button>
+    </section>
+  </body>
+</html>
